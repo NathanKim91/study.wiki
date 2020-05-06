@@ -8,6 +8,7 @@
 * JDK 1.8.0_251
 * Tomcat 8.5
 * Maven 3.6.3
+* STS 4
 
 ## 참조
 * [Spring Boot 개발 환경 세팅](https://osc131.tistory.com/115)
