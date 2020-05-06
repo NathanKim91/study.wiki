@@ -1,1 +1,1 @@
-1. Spring 개발 (spring)[https://github.com/NathanKim91/study/wiki/Spring1]
+1. [Spring 개발](https://github.com/NathanKim91/study/wiki/Spring1)
