@@ -1,8 +1,8 @@
 # 스프링 부트 개발환경 구성
 
 ## 기본 환경
-* OS: window10
-* IDE: Eclipse, VSCode
+* **OS**: window10
+* **IDE**: Eclipse, VSCode
 
 ## 개발 환경 구성
 * JDK 1.8.0_251
